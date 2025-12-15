@@ -1,0 +1,87 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\asalalc1312\\Documents\\repos\\ComponentesPersonalizados\\MiLibreriaWPF\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{814F5EB3-B0B5-419B-97B0-16068F7C3225}|MiLibreriaWPF\\MiLibreriaWPF.csproj|c:\\users\\asalalc1312\\documents\\repos\\componentespersonalizados\\milibreriawpf\\milibreriawpf\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{814F5EB3-B0B5-419B-97B0-16068F7C3225}|MiLibreriaWPF\\MiLibreriaWPF.csproj|solutionrelative:milibreriawpf\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{814F5EB3-B0B5-419B-97B0-16068F7C3225}|MiLibreriaWPF\\MiLibreriaWPF.csproj|c:\\users\\asalalc1312\\documents\\repos\\componentespersonalizados\\milibreriawpf\\milibreriawpf\\campodetextodp.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{814F5EB3-B0B5-419B-97B0-16068F7C3225}|MiLibreriaWPF\\MiLibreriaWPF.csproj|solutionrelative:milibreriawpf\\campodetextodp.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{814F5EB3-B0B5-419B-97B0-16068F7C3225}|MiLibreriaWPF\\MiLibreriaWPF.csproj|c:\\users\\asalalc1312\\documents\\repos\\componentespersonalizados\\milibreriawpf\\milibreriawpf\\campodetextodp.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{814F5EB3-B0B5-419B-97B0-16068F7C3225}|MiLibreriaWPF\\MiLibreriaWPF.csproj|solutionrelative:milibreriawpf\\campodetextodp.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{814F5EB3-B0B5-419B-97B0-16068F7C3225}|MiLibreriaWPF\\MiLibreriaWPF.csproj|c:\\users\\asalalc1312\\documents\\repos\\componentespersonalizados\\milibreriawpf\\milibreriawpf\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{814F5EB3-B0B5-419B-97B0-16068F7C3225}|MiLibreriaWPF\\MiLibreriaWPF.csproj|solutionrelative:milibreriawpf\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\asalalc1312\\Documents\\repos\\ComponentesPersonalizados\\MiLibreriaWPF\\MiLibreriaWPF\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "MiLibreriaWPF\\AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\asalalc1312\\Documents\\repos\\ComponentesPersonalizados\\MiLibreriaWPF\\MiLibreriaWPF\\AssemblyInfo.cs",
+              "RelativeToolTip": "MiLibreriaWPF\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T13:26:53.673Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CampoDeTextoDP.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\asalalc1312\\Documents\\repos\\ComponentesPersonalizados\\MiLibreriaWPF\\MiLibreriaWPF\\CampoDeTextoDP.xaml.cs",
+              "RelativeDocumentMoniker": "MiLibreriaWPF\\CampoDeTextoDP.xaml.cs",
+              "ToolTip": "C:\\Users\\asalalc1312\\Documents\\repos\\ComponentesPersonalizados\\MiLibreriaWPF\\MiLibreriaWPF\\CampoDeTextoDP.xaml.cs",
+              "RelativeToolTip": "MiLibreriaWPF\\CampoDeTextoDP.xaml.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAuwCUAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T13:23:57.798Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CampoDeTextoDP.xaml",
+              "DocumentMoniker": "C:\\Users\\asalalc1312\\Documents\\repos\\ComponentesPersonalizados\\MiLibreriaWPF\\MiLibreriaWPF\\CampoDeTextoDP.xaml",
+              "RelativeDocumentMoniker": "MiLibreriaWPF\\CampoDeTextoDP.xaml",
+              "ToolTip": "C:\\Users\\asalalc1312\\Documents\\repos\\ComponentesPersonalizados\\MiLibreriaWPF\\MiLibreriaWPF\\CampoDeTextoDP.xaml",
+              "RelativeToolTip": "MiLibreriaWPF\\CampoDeTextoDP.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-15T13:22:35.955Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\asalalc1312\\Documents\\repos\\ComponentesPersonalizados\\MiLibreriaWPF\\MiLibreriaWPF\\Class1.cs",
+              "RelativeDocumentMoniker": "MiLibreriaWPF\\Class1.cs",
+              "ToolTip": "C:\\Users\\asalalc1312\\Documents\\repos\\ComponentesPersonalizados\\MiLibreriaWPF\\MiLibreriaWPF\\Class1.cs",
+              "RelativeToolTip": "MiLibreriaWPF\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T13:20:19.409Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
